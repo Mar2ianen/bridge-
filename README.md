@@ -1,4 +1,4 @@
-# NedoBridge
+#Bridge
 
 Мультиплатформенный мост публикаций между Telegram, Fluxer, VK и MAX.
 
