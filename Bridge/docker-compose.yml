@@ -1,0 +1,18 @@
+services:
+  nedobridge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nedobridge
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_OPTIONS: --dns-result-order=ipv4first
+    volumes:
+      - ./data:/app/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
